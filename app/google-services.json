@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "666697923013",
+    "project_id": "firestoreb5",
+    "storage_bucket": "firestoreb5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:666697923013:android:25c398b513764c694733ac",
+        "android_client_info": {
+          "package_name": "org.freedu.firestoreb5"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAh4pCb6_eRJQUZLsiMA3nTPD_LzJtmcqs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
